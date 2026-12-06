@@ -1,4 +1,12 @@
+*
+!*/
+!.gitignore
+!*.cpp
+!*.c
+!*.h
+!*.hpp
+!*.ino
+!*.md
+!*.txt
 .vscode/
 build/
-*.out
-*.exe
