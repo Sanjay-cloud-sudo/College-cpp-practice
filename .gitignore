@@ -1,16 +1,4 @@
-*.exe
-*.out
-*.o
-.vscode/
-```[span_8](start_span)[span_8](end_span)
-# Ignore extensionless compiled C++ binaries on Linux
-*
-!*.*
-!*/
-!.gitignore
-
-# Ignore VS Code settings and extensionless compiled C++ binaries on Linux
-.vscode/
+[200~.vscode/~
 *
 !*.*
 !*/
