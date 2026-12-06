@@ -3,3 +3,8 @@
 *.o
 .vscode/
 ```[span_8](start_span)[span_8](end_span)
+# Ignore extensionless compiled C++ binaries on Linux
+*
+!*.*
+!*/
+!.gitignore
