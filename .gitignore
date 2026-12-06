@@ -8,3 +8,10 @@
 !*.*
 !*/
 !.gitignore
+
+# Ignore VS Code settings and extensionless compiled C++ binaries on Linux
+.vscode/
+*
+!*.*
+!*/
+!.gitignore
